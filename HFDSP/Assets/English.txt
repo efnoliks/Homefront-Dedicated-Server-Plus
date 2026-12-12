@@ -1,0 +1,265 @@
+Автобаланс сервера	Server auto-balance
+Автобаланс через панель	Balance from panel
+Адрес удалённого RCON	Remote RCON address
+Порт удалённого RCON	Remote RCON port
+Пароль удалённого RCON	Remote RCON password
+Игрок	Player
+Команда	Team
+Клан	Clan
+Пинг	Ping
+Уб.	Kills
+См.	Deaths
+ТК	TK
+Чёрный список	Ban list
+Бот	Bot
+Состояние	Status
+Сервер остановлен	Server stopped
+Папка сервера…	Server folder…
+Папка сервера выбрана.	Server folder selected.
+Запустить	Start server
+Остановить	Stop
+Обновить	Refresh
+Копировать адрес	Copy address
+Копировать пароль игры	Copy game password
+Подключение к локальному серверу определяется автоматически.	Local server connections are detected automatically.
+Подождите завершения текущего запроса.	Wait for the current request to finish.
+Исключить игрока	Kick player
+Забанить	Ban
+Разбанить	Unban
+Убить	Kill
+Сменить после смерти	Switch after death
+Сменить сразу	Switch now
+Сделать наблюдателем	Move to spectators
+Мут	Mute
+Снять мут	Unmute
+Перезапустить матч	Restart match
+Балансировать	Balance teams
+Форсировать очередь	Apply queued switches
+Игроки	Players
+Добавить автоматически	Auto-assign
+За Корею	Add to Korea
+За США	Add to USA
+Удалить бота	Remove bot
+Убрать всех	Remove all
+Боты	Bots
+Количество	Count
+В ротацию	Add to rotation
+Выше	Move up
+Ниже	Move down
+Убрать	Remove
+Сохранить ротацию	Save rotation
+Перезапустить сервер	Restart server
+Следующая по ротации	Next map
+Завершить по счёту	End by score
+Победа Кореи	Korea wins
+Победа США	USA wins
+Ничья	Draw
+Ротация сохранена. Она загрузится при следующем запуске.	Rotation saved for the next server start.
+Карты	Maps
+Общие	General
+Название сервера	Server name
+Сообщение дня	Message of the day
+Баннер	Banner
+Адрес сайта для демо	Demo website
+Интернет	Internet listing
+Записывать демо	Record demos
+Максимум игроков	Max players
+Тег клана для закрытых слотов	Clan tag for reserved slots
+Закрытые слоты	Reserved slots
+Пароль игры	Game password
+Ботов при запуске	Bots at startup
+Игра	Gameplay
+Лимит очков GC	GC score limit
+Лимит очков TDM	TDM score limit
+Лимит времени (−1 — без лимита)	Time limit (−1 for unlimited)
+Задержка возрождения, сек.	Respawn delay, sec.
+Начальные боевые очки	Starting battle points
+Множитель боевых очков	Battle point multiplier
+Максимальное время бездействия, сек.	Max idle time, sec.
+Ограничить информацию на карте	Limit map information
+Показывать только имена союзников	Show teammate names only
+Увеличить урон оружия	Increase weapon damage
+Усилить отдачу оружия	Increase weapon recoil
+Сократить интерфейс	Minimal HUD
+Только ручная перезарядка	Manual reload only
+Отключить камеру после смерти	Disable death camera
+Разрешить возрождение по отрядам	Enable squad spawning
+Камера техники от первого лица	First-person vehicle camera
+Снизить эффективность способностей	Reduce ability effectiveness
+Только режим аса для вертолёта	Ace flight mode only
+Огонь по своим	Friendly fire
+Играть без техники	Disable vehicles
+Сделать шаги громче	Increase footstep volume
+Включить штатное обнаружение читов	Enable built-in cheat detection
+Администрирование	Administration
+Пароль администратора / RCON	Admin / RCON password
+Порт опроса Steam	Steam query port
+Порт авторизации Steam	Steam auth port
+Порт RCON 1	RCON port 1
+Порт RCON 2	RCON port 2
+IPv4-адрес (0.0.0.0 — автоматически)	IPv4 address (0.0.0.0 for automatic)
+Адрес глобального списка блокировок	Global ban list URL
+Исключать игроков с высоким пингом	Kick players for high ping
+Порог пинга, мс	Ping limit, ms
+Предупредить после убийств союзников	Warn after team kills
+Исключить после убийств союзников	Kick after team kills
+Голосование	Voting
+Разрешить голосование	Enable voting
+Длительность голосования, сек.	Vote duration, sec.
+Пауза перед следующим голосованием, сек.	Vote cooldown, sec.
+Минимум игроков для голосования	Minimum players to vote
+Процент голосов для принятия	Votes required to pass, %
+Сохранить настройки	Save settings
+Создать	Create
+Загрузить	Load
+Удалить	Delete
+Настройки сохранены.	Settings saved.
+Профиль загружен.	Profile loaded.
+Профиль	Profile
+Настройки	Settings
+Проверьте значение «{0}».	Check the value for “{0}”.
+Укажите IPv4-адрес или 0.0.0.0 для автоматического выбора.	Enter an IPv4 address or use 0.0.0.0 for automatic selection.
+Закрытых слотов не может быть больше, чем всего слотов.	Reserved slots cannot exceed the total number of slots.
+Укажите разные порты RCON 1 и RCON 2.	Enter different values for RCON ports 1 and 2.
+Создать профиль	Create profile
+Имя нового профиля	New profile name
+Отмена	Cancel
+Подтвердить	Confirm
+Профиль создан на основе сохранённых настроек.	Profile created from the saved settings.
+Переместить профиль «{0}» в архив?	Archive the “{0}” profile?
+Профиль перемещён в Backups\Profiles.	Profile moved to Backups\Profiles.
+Подключить	Connect
+Отключить	Disconnect
+Порт	Port
+Пароль RCON	RCON password
+Для подключения укажите IPv4, порт и пароль RCON.	Enter an IPv4 address, port and RCON password.
+Отправить RCON	Send command
+Журнал и RCON	Log & RCON
+Карта —	No map
+Лобби	Intermission
+Процесс сервера запущен.	Server process started.
+Модуль болванчиков недоступен для этой сборки HFDedicated.exe.	The bot module is unavailable for this build of HFDedicated.exe.
+Локальный сервер ещё завершает работу.	The local server is still shutting down.
+Подключение RCON закрыто.	The RCON connection is closed.
+Это значение нельзя передать штатной команде RCON.	This value cannot be passed to the stock RCON command.
+Запретить вход	Ban player
+Причина бана	Ban reason
+Срок бана	Ban expiry
+До даты	Until date
+ГГГГ-ММ-ДД	YYYY-MM-DD
+Введите действительную дату в формате ГГГГ-ММ-ДД.	Enter a valid date in YYYY-MM-DD format.
+Без даты — бессрочно	Leave the date clear for a permanent ban
+После смерти сменит команду  {0}	Queued team switch after death for {0}
+Начать матч заново на текущей карте?	Restart the match on the current map?
+Сервер отклонил команду матча.	The server rejected the match command.
+Команда матча недоступна.	Match command unavailable.
+Подготовка копии сервера. Первый запуск может занять время.	Preparing the server. The first launch may take a moment.
+Сервер запускается…	Starting server…
+Сервер остановлен.	Server stopped.
+Удалённый сервер	Remote server
+Сервер запущен	Server running
+Сервер запускается	Starting server
+RCON подключён	RCON connected
+RCON недоступен	RCON unavailable
+Боты подключены	Bots ready
+Мод ботов недоступен	Bot module unavailable
+VAC включён	VAC on
+VAC выключен	VAC off
+Участников: {0}	Players: {0}
+Автобаланс сервера: {0}	Server auto-balance: {0}
+включён	on
+выключен	off
+В очереди замен: {0}	Queued switches: {0}
+Ожидает спавна	Awaiting spawn
+Болванчик	Dummy
+Связь с сервером восстановлена.	Server connection restored.
+Сервер готов.	Server ready.
+Процесс сервера завершился.	The server process exited.
+HFDedicated обнаружил запущенную Homefront.	HFDedicated detected an open instance of Homefront.
+Сервер сообщил об активном VAC. Лаунчер остановил этот запуск.	The server reported VAC enabled. HFDSP stopped it.
+Пароль RCON пуст. Остановите сервер и запустите его из панели, чтобы создать пароль.	RCON password missing. Restart the server from the launcher to create one.
+RCON подключён.	RCON connected.
+Модуль болванчиков недоступен.	The bot module is unavailable.
+Серверный модуль отклонил запрос.	The server module rejected the request.
+Корея	Korea
+США	USA
+Наблюдатель	Spectator
+Пароль игры не задан.	No game password is set.
+Скопировано в буфер обмена.	Copied to clipboard.
+HFDSP уже открыт.	HFDSP is already open.
+Обзор…	Browse…
+Найти автоматически	Find installation
+Установить через Steam	Install through Steam
+Выбрать папку	Select folder
+Папка Homefront Dedicated Server	Homefront Dedicated Server folder
+Папка сервера	Server folder
+Откройте Steam и установите Homefront Dedicated Server в разделе «Инструменты».	In Steam, install Homefront Dedicated Server from Tools.
+Укажите установленную копию сервера или откройте установку через Steam.	Select a server installation or install one through Steam.
+Выберите папку Homefront Dedicated Server	Select the Homefront Dedicated Server folder
+Найден Homefront Dedicated Server.	Homefront Dedicated Server found.
+Для имени профиля используйте до 32 латинских букв, цифр, дефисов или подчёркиваний.	Use up to 32 Latin letters, digits, hyphens or underscores for the profile name.
+Профиль с таким именем уже существует.	A profile with that name already exists.
+Основной профиль нельзя удалить.	The default profile cannot be deleted.
+Проверьте порт {0} в профиле сервера.	Check the {0} port in the server profile.
+Добавьте хотя бы одну карту в ротацию.	Add at least one map to the rotation.
+В профиле отсутствует раздел CustomPlaylist.	The profile is missing the CustomPlaylist section.
+Значение настройки должно занимать одну строку.	Enter the setting on a single line.
+Не найдены библиотеки Valve. Установите обычный Steam и откройте его один раз для обновления.	Valve libraries were not found. Install Steam and open it once to finish updating.
+Отсутствует встроенный модуль: {0}	Missing embedded module: {0}
+Модуль болванчиков пока не отвечает.	The bot module is not responding yet.
+Модуль болванчиков не подтвердил команду.	The bot module did not acknowledge the command.
+Выберите папку Homefront Dedicated Server.	Select the Homefront Dedicated Server folder.
+В папке должны быть Binaries\HFDedicated.exe и GCGame\Config.	The folder must contain Binaries\HFDedicated.exe and GCGame\Config.
+Профилей сервера пока нет. Создать профиль HFDSP с настройками по умолчанию?	There are no server profiles yet. Create an HFDSP profile with default settings?
+В папке GCGame\Config отсутствует штатный список карт playlists.txt.	The GCGame\Config folder is missing the original playlists.txt map list.
+Не удалось подтвердить подпись Valve у файла Steam: {0}	Could not verify the Valve signature on Steam file: {0}
+В профиле отсутствует AdminPassword.	The profile is missing AdminPassword.
+Сервер сообщил неверный второй порт RCON.	The server reported an invalid second RCON port.
+Сервер RCON ещё запускается.	RCON is still starting.
+Сервер RCON отклонил авторизацию.	The RCON server rejected authentication.
+Сервер RCON не ответил на подключение.	The RCON server did not respond.
+Сервер закрыл подключение RCON.	The server closed the RCON connection.
+Неполный заголовок RCON.	Incomplete RCON header.
+Ответ RCON имеет неверный размер.	Invalid RCON response length.
+Неполный ответ RCON.	Incomplete RCON response.
+Сервер уже запущен.	The server is already running.
+Параметр iMaxPlayers профиля HFDSP должен быть числом от 1 до 32.	The iMaxPlayers setting must be an integer from 1 to 32.
+Сервер ещё завершает работу.	The server is still shutting down.
+Раздел [{0}] отсутствует в {1}.	Section [{0}] is missing in {1}.
+Homefront Dedicated Server уже открыт.	Homefront Dedicated Server is already open.
+Параметр iMaxPlayers профиля должен быть числом от 1 до 32.	The iMaxPlayers setting must be an integer from 1 to 32.
+Укажите IPv4-адрес. Для автоматического выбора используйте 0.0.0.0.	Enter an IPv4 address or use 0.0.0.0 for automatic selection.
+В этой сборке отсутствует встроенная среда .NET 10 x86.	This build is missing the embedded .NET 10 x86 runtime.
+Встроенная среда .NET повреждена. Переименуйте папку «{0}» и повторите запуск.	The embedded .NET runtime is damaged. Rename “{0}” and try again.
+Встроенная среда .NET 10 x86 содержит неполный набор файлов.	The embedded .NET 10 x86 runtime is incomplete.
+Сервер отклонил удаление бота.	The server rejected the bot removal.
+Команда недоступна.	Command unavailable.
+Не удалось добавить ботов. Свободных мест для ботов: {0}.	Could not add bots. Available bot slots: {0}.
+Добавлено ботов: {0}.	Bots added: {0}.
+Боты удалены.	Bots removed.
+Выбранный бот уже отсутствует.	The selected bot is already gone.
+{0} удалён.	{0} removed.
+Бот возродится через пять секунд.	The bot will respawn in five seconds.
+Нет живого бота с таким номером.	No living bot with that number.
+Укажите номер бота.	Enter the bot number.
+Бот ещё не вошёл в матч.	The bot has not joined the match yet.
+Сервер отклонил смену команды.	The server rejected the team switch.
+Команда бота изменена.	Bot team changed.
+Матч перезапущен.	Match restarted.
+Нет активного матча.	No active match.
+Неизвестный результат матча.	Unknown match result.
+Сервер завершает матч.	The server is ending the match.
+Проверьте название и режим карты.	Check the map name and mode.
+Отключить всех игроков, удалить ботов и перезапустить сервер с текущим профилем?	Disconnect all players, remove all bots and restart the server with the current profile?
+Для перезапуска требуется подключение к локальному серверу.	Connect to the local server to restart it.
+Сервер не подтвердил отключение всех игроков. Перезапуск отменён.	The server did not confirm that all players disconnected. Restart cancelled.
+Все игроки отключены. Перезапуск сервера…	All players disconnected. Restarting server…
+Отключение игроков и перезапуск сервера…	Disconnecting players and restarting the server…
+Карта пока не загружена.	The map has not loaded yet.
+Модуль болванчиков остановлен: {0}	The bot module stopped: {0}
+Русский	Russian
+Язык интерфейса	Interface language
+Ротация карт	Map rotation
+Текущий сервер	Server status
+Причина бана для {0}	Ban reason for {0}
+Выбранный язык действует до закрытия окна. Файл настроек недоступен для записи.	This language will stay active for this session. The preferences file is read-only.
